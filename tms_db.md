@@ -4,7 +4,7 @@
 - DB version = mongodb 2.4.9 
 - Tool version = pymongo 2.6.3
 
-## pymongo install
+## install pymongo2.6.3
 ```sh
  sudo apt-get install python-pip
  python -m pip install pymongo==2.6.3
