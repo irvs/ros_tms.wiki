@@ -5,9 +5,10 @@
 - Tool version = pymongo 2.6.3
 
 ## pymongo install
+```sh
  sudo apt-get install python-pip
-
  python -m pip install pymongo==2.6.3
+```
 
 ## tms_db_manager package
 
