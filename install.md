@@ -36,7 +36,7 @@ sudo ntpdate ntp.nict.jp
 Two-line installation
 
 ```sh
-wget https://raw.githubusercontent.com/oroca/oroca-ros-pkg/master/ros_indigo_install.sh
+wget https://raw.githubusercontent.com/irvs/rosbook_jp/master/ros_indigo_install.sh
 sh ros_indigo_install.sh
 ```
 
