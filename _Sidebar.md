@@ -1,7 +1,7 @@
 ROS-TMS
 * [Introduction](home)
-* [Installation](install)
-* [Installation(<=4.0)](install)
+* [Installation](install(kinetic))
+* [Installation(<=4.0)](install(indigo))
 * [Commands](commands)
 
 Messages of ROS-TMS
