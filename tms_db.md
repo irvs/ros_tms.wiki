@@ -26,7 +26,7 @@ rosrun tms_db_manager tms_db_publisher.py
 ## If you want to backup:
 
 ```sh
-roslaunch tms_db_manager tms_db_manager.launch is_backup:=true
+roslaunch tms_db_manager tms_db_manager.launch backup:=true
 ```
 
 ## Dump
