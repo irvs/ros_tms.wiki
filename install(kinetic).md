@@ -1,13 +1,13 @@
 # 1. Install the Ubuntu
 
-### 1.1 Install the Ubuntu 14.04 LTS 64BIT (Download URL)
+### 1.1 Install the Ubuntu 16.04 LTS 64BIT (Download URL)
 : http://www.ubuntu.com/download/desktop
 
 ### 1.2 Set Network IP (recommended)
 Super Key >> network connection >> Add >> Ethernet or Wi-Fi >> Naming >> 
 IPv4 Settings >> Manual >> Set network below
 
-* Address 192.168.4.xxx (call Mr. pyo)
+* Address 192.168.4.xxx
 * Netmask 255.255.255.0
 * Gateway 192.168.4.2
 * DNS servers 133.5.6.1
@@ -31,32 +31,23 @@ sudo ntpdate ntp.nict.jp
 
 # 2. Install the ROS
 
-### 2.1 Install the ROS Indigo
-
-Two-line installation
-
-```sh
-wget https://raw.githubusercontent.com/irvs/rosbook_jp/master/ros_indigo_install.sh
-sh ros_indigo_install.sh
-```
-
-or
+### 2.1 Install the ROS Kinetic
 
 wiki page URL for Installation the ROS
-: http://wiki.ros.org/indigo/Installation/Ubuntu
+: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 or
 
 ```sh
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
-wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install ros-indigo-desktop-full
-sudo apt-get install ros-indigo-rqt-*
+sudo apt-get install ros-kinetic-desktop-full
+sudo apt-get install ros-kinetic-rqt-*
 sudo rosdep init
 rosdep update
-source /opt/ros/indigo/setup.bash
+source /opt/ros/kinetic/setup.bash
 sudo apt-get install python-rosinstall
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
@@ -68,7 +59,7 @@ catkin_make
 if you want to delete the ROS, run the purge command.
 
 ```sh
-sudo apt-get purge ros-indigo-*
+sudo apt-get purge ros-kinetic-*
 ```
 
 ### 2.2 Set the .bashrc file for ROS
@@ -91,8 +82,8 @@ alias m='make -j4 -l4'
 alias gs='git status'  
 alias gp='git pull'
 
-# Set ROS Indigo
-source /opt/ros/indigo/setup.bash 
+# Set ROS Kinetic
+source /opt/ros/kinetic/setup.bash 
 source ~/catkin_ws/devel/setup.bash 
 alias cw='cd ~/catkin_ws' 
 alias cs='cd ~/catkin_ws/src' 
@@ -164,15 +155,7 @@ cd ~/catkin_ws/src/ros_tms/dependency
 ./install_dependencies_pkg.sh
 ```
 
-# 5. Install the [ARIA lib](http://robots.mobilerobots.com/wiki/ARIA)
-
-```sh
-cd ~/
-wget http://robots.mobilerobots.com/ARIA/download/current/libaria_2.8.1+ubuntu12+gcc4.6_amd64.deb
-sudo dpkg -i libaria_2.8.1+ubuntu12+gcc4.6_amd64.deb
-```
-
-# 6. Run the catkin_make
+# 5. Run the catkin_make
 
 ```sh
 cd ~/catkin_ws/ && catkin_make
