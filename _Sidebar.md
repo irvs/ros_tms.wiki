@@ -9,7 +9,6 @@ Messages of ROS-TMS
 
 Database
 * [tms_db](tms_db)
-* [tms_db_manager](tms_db_manager)
 
 Task Scheduler
 * [tms_ts_smach](tms_ts_smach)
