@@ -1,6 +1,7 @@
 ROS-TMS
 * [Introduction](home)
 * [Installation](install)
+* [Installation(<=4.0)](install)
 * [Commands](commands)
 
 Messages of ROS-TMS
