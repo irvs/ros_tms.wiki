@@ -107,7 +107,8 @@ rosservice call /tms_ts_master "{rostime: 0, task_id: 8005, robot_id: 2003, obje
 
 ```sh
 roscd smartpal5_description/urdf
-rosrun xacro xacro.py smartpal5.urdf.xacro > smartpal5.urdf
+#rosrun xacro xacro.py smartpal5.urdf.xacro > smartpal5.urdf
+rosrun xacro xacro --inorder smartpal5.urdf.xacro > smartpal5.urdf
 check_urdf smartpal5.urdf | less
 urdf_to_graphiz smartpal5.urdf
 ```
