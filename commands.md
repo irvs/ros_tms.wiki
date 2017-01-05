@@ -190,5 +190,5 @@ send command from Andloid application "tms_ur_commander"
 or
 
 ```sh
-rosservice call /tms_ts_master "{rostime:0,task_id:8001,robot_id:2003,object_id:7001,user_id:1002,place_id:0,priority:0}"
+rosservice call /tms_ts_master "{rostime: 0, task_id: 8001, robot_id: 2003, object_id: 7004, user_id: 1002, place_id: 0, priority: 0}" 
 ```
