@@ -1,14 +1,10 @@
 ## wifi setting
-```
-B-senのルータから伸びるLANをwifi(Net Gear)のInternetに接続
-電源投下
-```
+1. B-senのルータから伸びるLANをwifi(Net Gear)のInternetに接続
+2. 電源投下
 
 ## serverPC setting
-```
-wifi(Net Gear)とserverPCが接続されていることを確認
-IP addressが192.168.50.192になっていることを確認
-```
+1. wifi(Net Gear)とserverPCが接続されていることを確認
+2. IP addressが192.168.50.192になっていることを確認
 
 ## serverPC Execute command
 ```
@@ -17,11 +13,12 @@ roslaunch tms_rc_pot portable_master.launch
 ```
 
 ## PortableGO setting
+
+1. ポータブルGOを初期位置に並列
+2. ポータブルGOが何号機か確認（ポータブル頭部裏に記載）
+3. ポータブルGOの電源投下（頭部スイッチ）
+4. ポータブルにssh接続
 ```
-ポータブルGOを初期位置に並列
-ポータブルGOが何号機か確認（ポータブル頭部裏に記載）
-ポータブルGOの電源投下（頭部スイッチ）
-ポータブルにssh接続
 ssh  odroid@192.168.50.181  //ポータブルGO 1号機
 ssh  odroid@192.168.50.182  //ポータブルGO 2号機
 ssh  odroid@192.168.50.183  //ポータブルGO 3号機
