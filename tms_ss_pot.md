@@ -24,10 +24,9 @@ rosrun tms_ss_pot urg_tracker
 ssh odroid@192.168.4.181 //キッチンの上　password: odroid
 ssh odroid@192.168.4.184 //戸棚の上　　　password: odroid
 ssh odroid@192.168.4.187 //inteligent棚　password: odroid
-
-roscore //サーバPCにて(192.168.4.26や192.168.4.170など　ROS_MASTER確認)
+roscore 　　　//サーバPCにて(ROS_MASTER_IP確認)
 sudo chmod a+rw /dev/ttyACM0　//それぞれのodroid上で
-roslaunch tms_ss_pot pot_urg.launch //それぞれのodroid上で　LRF起動
+roslaunch tms_ss_pot pot_urg.launch //それぞれのodroid上でLRF起動
 rostopic echo /scan　//サーバPCにて
 roslaunch tms_ss_pot tracker_multi_demo.launch //サーバPCにて全ノード立ち上げ
 
