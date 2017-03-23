@@ -21,17 +21,18 @@ rosrun tms_ss_pot urg_tracker
 2. サーバPCはなるべく有線接続する（IP 192.168.4.26や192.168.4.170など）
 3. ポータブルにssh接続する
 ```
-ssh odroid@192.168.4.181 //キッチンの上
-ssh odroid@192.168.4.184 //戸棚の上
-ssh odroid@192.168.4.187 //inteligent棚
-password: odroid
-```
-roscore //サーバPCにて(192.168.4.26や192.168.4.170など　ROS_MASTER確認)
+ssh odroid@192.168.4.181 //キッチンの上　password: odroid
+ssh odroid@192.168.4.184 //戸棚の上　　　password: odroid
+ssh odroid@192.168.4.187 //inteligent棚　password: odroid
 
-4. sudo chmod a+rw /dev/ttyACM0　//それぞれのodroid上で
-5. roslaunch tms_ss_pot pot_urg.launch //それぞれのodroid上で　LRF起動
-6. rostopic echo /scan　//サーバPCにて
-7. roslaunch tms_ss_pot tracker_multi_demo.launch //サーバPCにて全ノード立ち上げ
+roscore //サーバPCにて(192.168.4.26や192.168.4.170など　ROS_MASTER確認)
+sudo chmod a+rw /dev/ttyACM0　//それぞれのodroid上で
+roslaunch tms_ss_pot pot_urg.launch //それぞれのodroid上で　LRF起動
+rostopic echo /scan　//サーバPCにて
+roslaunch tms_ss_pot tracker_multi_demo.launch //サーバPCにて全ノード立ち上げ
+
+```
+
 
 
 
