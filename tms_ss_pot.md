@@ -17,7 +17,7 @@ roslaunch tms_ss_pot pot_urg.launch
 ```
 rosrun tms_ss_pot urg_single_tracker
 ```
-※サブスクライブノードとパブリッシュノードのトピック名が一致しているかかくにんするこｔ
+※サブスクライブノードとパブリッシュノードのトピック名が一致しているか確認すること
 
 ## muliti tracker
 ## B-sen
