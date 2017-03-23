@@ -30,12 +30,27 @@ ssh odroid@192.168.4.187      //inteligent棚　password: odroid
 roscore 　　　                //サーバPCにて(ROS_MASTER_IP確認)
 sudo chmod a+rw /dev/ttyACM0　     //それぞれのodroid上で
 roslaunch tms_ss_pot pot_urg.launch    //それぞれのodroid上でLRF起動
-rostopic echo /scan　   //サーバPCにて
+rostopic echo /scan　   //サーバPCにてトピックが出てるか確認
 roslaunch tms_ss_pot tracker_multi_demo.launch     //サーバPCにて全ノード立ち上げ
 
 ```
+## 928
+1. ポータブルの電源を入れる
+2. サーバPCはなるべく有線接続する（IP 192.168.4.26や192.168.4.170など）
+3. ポータブルにssh接続する (事前にポータブルのIPを確認しておくこと)
+```
+ssh odroid@ODROID_IP      //928の作業スペース　password: odroid
+roscore 　　　                //サーバPCにて(ROS_MASTER_IP確認)
+sudo chmod a+rw /dev/ttyACM0　     //それぞれのodroid上で
+roslaunch tms_ss_pot pot_urg.launch    //それぞれのodroid上でLRF起動
+rostopic echo /scan　   //サーバPCにてトピックが出てるか確認
+roslaunch tms_ss_pot tracker_single_demo.launch     //サーバPCにて全ノード立ち上げ
+```
 
-
-
-
-
+## レーザの可視化
+```
+rosrun tms_ss_pot laser_visualize
+or
+rosrun tms_ss_pot laser_visualize_multi
+```
+※レーザのパブリッシャーのトピック名とサブスクライブのトピック名が一致しているか確認
