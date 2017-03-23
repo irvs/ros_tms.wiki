@@ -1,4 +1,5 @@
 Ubuntu16.04に合わせているため、詳しくは坂本issue（ROS-TMS 5.0）参照
+一連の流れを河村先生と確認済み
 
 ## wifi setting
 1. B-senのルータから伸びるLANをwifi(Net Gear)のInternetに接続
