@@ -1,3 +1,5 @@
+※サブスクライブノードとパブリッシュノードのトピック名が一致しているか確認すること
+
 ## Single tracker
 ## Prepare Portable(URG-04LX-UG01)
 
@@ -13,8 +15,10 @@ roslaunch tms_ss_pot pot_urg.launch
 1. start running human_trakcer_node 
 2. before runnninng confirm three potables connect(if not laserpoints, not start) 
 ```
-rosrun tms_ss_pot urg_tracker
+rosrun tms_ss_pot urg_single_tracker
 ```
+※サブスクライブノードとパブリッシュノードのトピック名が一致しているかかくにんするこｔ
+
 ## muliti tracker
 ## B-sen
 1. ポータブルの電源を入れる
