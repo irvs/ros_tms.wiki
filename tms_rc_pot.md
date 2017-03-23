@@ -1,3 +1,5 @@
+Ubuntu16.04に合わせているため、詳しくは坂本issue（ROS-TMS 5.0）参照
+
 ## wifi setting
 1. B-senのルータから伸びるLANをwifi(Net Gear)のInternetに接続
 2. 電源投下
