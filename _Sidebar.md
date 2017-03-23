@@ -19,6 +19,7 @@ Robot Controller
 * [tms_rc_pioneer](tms_rc_pioneer)
 * [tms_rc_smartpal](tms_rc_smartpal)
 * [tms_rc_turtlebot](tms_rc_turtlebot)
+* [tms_rc_pot](tms_rc_pot)
 
 Robot Motion Planning
 * [tms_rp_action](tms_rp_action)
