@@ -1,113 +1,91 @@
-# Execute
-
 ## wifi setting
-
 ```
+B-senのルータから伸びるLANをwifi(Net Gear)のInternetに接続
+電源投下
+```
+
+## serverPC setting
+```
+wifi(Net Gear)とserverPCが接続されていることを確認
+IP addressが192.168.50.192になっていることを確認
 ```
 
 ## serverPC Execute command
-
 ```
-ssh box02@192.168.4.201 (9daiBox)
-./start_omniNames 
-rosrun tms_rc_smartpal_control smartpal5_control
+roscore
+roslaunch tms_rc_pot portable_master.launch
+```
+
+## PortableGO setting
+```
+ポータブルGOを初期位置に並列
+ポータブルGOが何号機か確認（ポータブル頭部裏に記載）
+ポータブルGOの電源投下（頭部スイッチ）
+ポータブルにssh接続
+ssh  odroid@192.168.50.181  //ポータブルGO 1号機
+ssh  odroid@192.168.50.182  //ポータブルGO 2号機
+ssh  odroid@192.168.50.183  //ポータブルGO 3号機
+ssh  odroid@192.168.50.184  //ポータブルGO 4号機
+ssh  odroid@192.168.50.185  //ポータブルGO 5号機
+ssh  odroid@192.168.50.186  //ポータブルGO 6号機
+ssh  odroid@192.168.50.187  //ポータブルGO 7号機
+ssh  odroid@192.168.50.188  //ポータブルGO 8号機
+ssh  odroid@192.168.50.189  //ポータブルGO 9号機
+ssh  odroid@192.168.50.190  //ポータブルGO 10号機
+ssh  odroid@192.168.50.191  //ポータブルGO 11号機
+(password: odroid)
+```
+
+## PortableGO Execute command
+```
+sudo su
+roslaunch tms_rc_pot portable_minimal_coi2.launch //もしCOI2階で動作するなら
 or
-rosrun tms_rc_smartpal_control smartpal4_control
-rosrun tms_rc_smartpal_tts smartpal_tts
+roslaunch tms_rc_pot portable_minimal_coi1.launch //もしCOI1階で動作するなら
+
+※エラーがでて動作しないときは、USB接続部分を確認すべし。USB接続がしっかりとしていないことでserialプログラムがエラーを起こす
+lsusb
+or
+sudo chmod a+rw /dev/ttyUSB0 //ポータブルが接続されてないと認識できない
 ```
 
-## sp_control.srv
+## almi plate setting
+```
+アルミ板をB-sen玄関部に設置する
+```
+※B-senの玄関は突起部分があり、ポータブルGOは外に出られないため、アルミ板を設置して通行ができるようにする
 
-```cpp
-int8 unit       // unit of robot : Vehicle, ArmR, ArmL, GripperR, GripperL, Lumba, CC
-int8 cmd        // command : clearAlarm, setPower, setServo, getpos, move, etc..
-float64[] arg   // argument
----
-int8 result     // return result
-float64[] val   // return value
+## PortableGO move start
+```
+roslaunch tms_rc_pot pot_goal_position.launch
+```
+※このコマンドですべてのポータブルGOが目標位置に向かって動き出す
+
+## Other commands
+## monitor mode command
+※もし、移動を省き、目標位置付近で監視モード（車いす、人などの監視）をしたいなら、目標地点にポータブルGOを置いて上記コマンド
+```
+roslaunch tms_rc_pot pot_detect_position.launch
 ```
 
-
-## srv detailed instructions
-* https://docs.google.com/spreadsheets/d/1Uk8oeA23eFo-7iyWdG7zEOSk0Jy0ZTVVgjWgOoQ7Nts/edit?usp=sharing
-
-## Control speed
-
-* Vehicle 200
-* Lumba    20
-* Arm      50
-
-# Development
-
-## CORBA install
-
+## start position mode command
+※ポータブルGOの初期位置は固定であるが、その初期位置を一時的に変えたいなら下記コマンド
 ```
-omniorb
-omniorb-idl
-omniorb-nameserver
-libomniorb4-1
-libomniorb4-dev
+roslaunch tms_rc_pot pot_start_position.launch
 ```
 
-## Edit bashrc and omniORB.cfg file
-
+## RViz
+ポータブルGOが動作している様子をRVizにて表示
 ```
-gedit ~/.bashrc
-```
-
-```
-export LD_LIBRARY_PATH=/usr/include:/usr/include/omniORB4:$LD_LIBRARY_PATH
-export OMNIORB_CONFIG=/etc/omniORB.cfg
-export OMNIORB_USEHOSTNAME=192.168.4.201
+roslaunch tms_rc_pot pot_rviz.launch
 ```
 
+## Turn off portableGO
+ポータブルGOが動作している様子をRVizにて表示
 ```
-sudo gedit /etc/omniORB.cfg
+ノードを切る（Ctrl + C）
+sudo shutdown now
+ポータブルGOの電源を切る（スイッチ）　※大事
 ```
+※ポータブルのバッテリーがリチウムポリマーを使用しているため、電源には十分に注意すること
 
-```
-InitRef = NameService=corbaloc:iiop:192.168.4.201:5006/NameService
-```
-
-## Make start_omniNames file
-
-```
-gedit ~/.start_omniNames
-```
-
-```
-#!/bin/bash
-rm ~/OmniORB_log/omninames-pyo.log
-rm ~/OmniORB_log/omninames-pyo.bak
-omniNames -start 5006 -logdir ~/OmniORB_log
-```
-
-## Edit CMakeLists.txt
-
-```
-gedit CMakeLists.txt
-```
-
-```
-target_link_libraries(smartpal5_control ${catkin_LIBRARIES} omniORB4 omnithread)
-```
-
-```
-rosservice call /sp5_control 1 15 [100,100,0]
-```
-
-
-## Use tts
-
-```
-rosservice call /smartpal5_tts "one two three four five"
-```
-
-## calculate for moveCooperative function
-下軸および上軸の目標位置θ 1 ，θ 2 は，上体目標角度をθとすると，
-```
-θ 1 = -θ/3
-
-θ 2 = 4θ/3
-```
-で表される．
