@@ -60,7 +60,7 @@ roslaunch tms_rc_pot pot_goal_position.launch
 
 ## Other commands
 ## monitor mode command
-※もし、移動を省き、目標位置付近で監視モード（車いす、人などの監視）をしたいなら、目標地点にポータブルGOを置いて上記コマンド
+※もし、移動を省き、目標位置付近で監視モード（車いす、人などの監視）を初期から行いたいなら、目標地点にポータブルGOを置いて上記コマンド
 ```
 roslaunch tms_rc_pot pot_detect_position.launch
 ```
