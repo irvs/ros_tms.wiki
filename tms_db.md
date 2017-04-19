@@ -23,7 +23,7 @@ rosrun tms_db_manager tms_db_publisher.py
 ```
 
 
-## If you want to backup:
+## If you want to run tms_db_backuper.py:
 
 ```sh
 roslaunch tms_db_manager tms_db_manager.launch backup:=true
@@ -54,6 +54,12 @@ mongoexport --db rostmsdb --collection now --out now.json
 roscd tms_db_manager/json/
 mongoimport --db rostmsdb --collection default --file default.json
 mongoimport --db rostmsdb --collection now --file now.json
+```
+
+## DB backup
+```sh
+roscd tms_db_manager/json/
+./backup.sh
 ```
 
 ## web browser 
