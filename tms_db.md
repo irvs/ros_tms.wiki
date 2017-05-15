@@ -74,6 +74,7 @@ http://localhost:27017/
 ## GUI Tool
 http://robomongo.org/
 
+<!--
 # ROS-TMS Database Tables
 
 | table name | type | explanation |
@@ -124,21 +125,9 @@ CREATE TABLE `data` (
   PRIMARY KEY (`time`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
+-->
 
-### 移動候補点の定義：【id table】
-:+1: robot/furnitureのetc_dataに,以下の形で定義
-(複数のロボットに対して定義するときは,「;」で繋ぐ)
-
-`robot_name;x(mm),y(mm),yaw(deg)`
-
-### タスクの定義：【id table(8001~8999)】
-例(get_object): 9001$oid 9002$oid + 9003$uid +
-
-User Requestから来る最大の引数データ
-
-`oid:object_id, uid:user_id, rid:robot_id, pid:place_id`
-
-
+<!--
 # Update the content of ID Table
 
 ```mysql
@@ -154,7 +143,7 @@ history_data, PRIMARY KEY (`time`)
 backup_data, PRIMARY KEY (`time`)
 data_xxx, PRIMARY KEY (`time`)
 ```
-
+-->
 # tmsdbStamped.msg
 
 ```cpp
@@ -190,6 +179,7 @@ int32     state
 string    task
 string    note
 string    tag
+string    announce
 ```
 
 # TmsdbGetData.srv
@@ -229,6 +219,7 @@ tms_msg_db/Tmsdb[]  tmsdb
 |task         | Task​ | string |
 |note         | note​ | string |
 |tag          | tag​ | string |
+|announce     | announce | string |
 
 * joint (smartpal5)
 : lumba_low, lumba_high, jR[0]...[6], gripper_right, jL[0]...[6], gripper_left
@@ -259,6 +250,7 @@ tms_msg_db/Tmsdb[]  tmsdb
 | y | Left | G |
 | z | Up | B |
 
+<!--
 # Center position of model in ROS-TMS
 
 * Center coordinates of the model: Middle of model
@@ -349,11 +341,24 @@ http://192.168.4.170/phpmyadmin/
 
 http://dev.mysql.com/doc/refman/5.6/en/index.html
 
-
 # model_list.txt (tms_rp_rostms_plugin)
 
 ros_tms/tms_rp/tms_models/model_list.txt
+-->
 
 # Object 25 
 
 [[images/object_in_environment.png]]
+
+### 移動候補点の定義：【id table】
+:+1: robot/furnitureのetc_dataに,以下の形で定義
+(複数のロボットに対して定義するときは,「;」で繋ぐ)
+
+`robot_name;x(mm),y(mm),yaw(deg)`
+
+### タスクの定義：【id table(8001~8999)】
+例(get_object): 9001$oid 9002$oid + 9003$uid +
+
+User Requestから来る最大の引数データ
+
+`oid:object_id, uid:user_id, rid:robot_id, pid:place_id`
