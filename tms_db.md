@@ -62,6 +62,12 @@ roscd tms_db_manager/json/
 ./backup.sh
 ```
 
+## DB sort
+```sh
+roscd tms_db_manager/json/
+./sort.py
+```
+
 ## web browser 
 http://localhost:27017/
 
