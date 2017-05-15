@@ -25,13 +25,13 @@ robots' driver
 // ロボットの状態がReadyになるまで待機していることが前提
 // smartpal5_2はローカルで変更された関数があるので注意．
 ```
-
+<!--
 :star: (move,graspで引数にoidを使うとき)物品を手動で配置
 
 1. SmartPalV,棚6011のとき:チップスター(x,y,z,place,sensor,state)=(615,30,830,6011,3001 or 3005,1)
 
 2. SmartPalV,棚6010のとき:チップスター(x,y,z,place,sensor,state)=(230,0,600,6010,3001 or 3005,1)
-
+-->
 * TSとSmach Viewerの起動
 ```
 // run ts_master
