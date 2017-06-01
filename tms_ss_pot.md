@@ -55,3 +55,9 @@ rosrun tms_ss_pot laser_visualize_multi
 ```
 ※レーザのパブリッシャーのトピック名とサブスクライブのトピック名が一致しているか確認
 ※人の軌跡が綺麗に出ない時は、window_time などを変更してみてください。
+
+
+## 追跡対象の可視化
+```
+rosrun tms_ss_pot visualize
+```
