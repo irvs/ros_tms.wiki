@@ -26,7 +26,16 @@ sudo apt-get install chrony
 2) Setup sync NTP
 
 ```sh
-sudo ntpdate ntp.nict.jp
+sudo gedit /etc/chrony/chrony.conf
+```
+comment out and add following sentences
+```sh
+#pool 2.debian.pool.ntp.org offline iburst
+server ntp.nict.jp iburst 
+```
+restart 
+```sh
+sudo service chrony restart
 ```
 
 # 2. Install the ROS
