@@ -175,12 +175,12 @@ or
 cm
 ```
 
+Try catkin_make few times if you encounter some errors.
+
 If you want to compile a specific package, use "--pkg" option.
 
 ```sh
 cd ~/catkin_ws/
 catkin_make --pkg PKGNAME
 ```
-
-Try catkin_make few times if you encounter some errors.
 
