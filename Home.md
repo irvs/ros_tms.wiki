@@ -14,6 +14,7 @@ Yoonseok Pyo, Kouhei Nakashima, Shunya Kuwahata, Ryo Kurazume, Tokuo Tsuji, Kenâ
 ## Version 5.0 for ROS Indigo 
 * date : 2017.04.01 (since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)
 * current version : 5.0.1 (2017.04.01)
+* url : https://github.com/irvs/ros_tms/wiki/install(kinetic)
 
 * dependency software :
  * Ubuntu 16.04 LTS 64BIT
@@ -27,6 +28,7 @@ Yoonseok Pyo, Kouhei Nakashima, Shunya Kuwahata, Ryo Kurazume, Tokuo Tsuji, Kenâ
 ## Version 4.0 for ROS Indigo 
 * date : 2016.02.12 (since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)
 * current version : 4.0.1 (2016.02.12)
+* url : https://github.com/irvs/ros_tms/wiki/install(indigo)
 
 * dependency software :
  * Ubuntu 14.04 LTS 64BIT
