@@ -38,7 +38,7 @@ restart
 sudo service chrony restart
 ```
 
-# 2. Install the ROS
+# 2. Install ROS
 
 ### 2.1 Install the ROS Kinetic
 
@@ -130,7 +130,7 @@ git config --global --add color.ui true
 git config --global --list
 ```
 
-:high_voltage_sign: Don`t forget the SSH Keys!
+:high_voltage_sign: Don`t forget to create your SSH Keys!
 
 ```sh
 ssh-keygen -t rsa -C YOUR_EMAIL
