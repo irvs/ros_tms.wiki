@@ -169,6 +169,11 @@ cd ~/catkin_ws/src/ros_tms/dependency
 ```sh
 cd ~/catkin_ws/ && catkin_make
 ```
+or
+
+```sh
+cm
+```
 
 or Use "--pkg" option, If you want to just comfile a specific package.
 
