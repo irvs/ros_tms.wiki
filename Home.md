@@ -50,6 +50,7 @@ Yoonseok Pyo, Kouhei Nakashima, Shunya Kuwahata, Ryo Kurazume, Tokuo Tsuji, Kenâ
  Junya Sakamoto (sakamoto at irvs.ait.kyushu-u.ac.jp)
 
 * developer :
+
  2017 : Kazuto Nakashima, Junya Sakamoto, Ukyo Katsura, Kouhei Kiyoyama, Asuka Egashira, Kohei Matsumoto, Masato Imai, Tomoki Hiramatsu
 
  2016 : Yuta Watanabe, Akio Shigekane, Daisuke Inada, Kazuto Nakashima, Yuta Horikawa, Junya Sakamoto, Kouhei Kiyoyama
