@@ -175,7 +175,7 @@ or
 cm
 ```
 
-or use "--pkg" option, if you want to compile a specific package.
+If you want to compile a specific package, use "--pkg" option.
 
 ```sh
 cd ~/catkin_ws/
