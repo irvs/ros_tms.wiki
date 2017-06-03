@@ -182,3 +182,5 @@ cd ~/catkin_ws/
 catkin_make --pkg PKGNAME
 ```
 
+Try catkin_make few times if you encounter some errors.
+
