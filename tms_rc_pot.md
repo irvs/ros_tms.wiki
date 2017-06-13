@@ -94,6 +94,7 @@ gmappingでキーボードからの入力で移動して地図を作成する方
 ```
 rosbag record -o slamdata /scan /tf
 roslaunch tms_rc_pot portable_minimum.launch
+rosrun tms_rc_pot portable_keyop
 ```
 データを取得した後
 ```
