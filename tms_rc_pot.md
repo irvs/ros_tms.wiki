@@ -89,3 +89,19 @@ sudo shutdown now
 ```
 ※ポータブルのバッテリーがリチウムポリマーを使用しているため、電源には十分に注意すること
 
+## SLAMで地図作成
+gmappingでキーボードからの入力で移動して地図を作成する方法
+```
+rosbag record -o slamdata /scan /tf
+roslaunch tms_rc_pot portable_minimum.launch
+```
+データを取得した後
+```
+rosbag play slamdata
+roslaunch tms_rc_pot portable_slam.launch
+```
+## 1m前進させたい時
+```
+roslaunch tms_rc_pot portable_minimal_coi2.launch
+rostopic pub /pot2/move_base_simple/goal geometry_msgs/PoseStamped '{header: {stamp: now, frame_id: "map2"}, pose: {position: {x: 2.0, y: 0.0, z: 0.0}, orientation: {w: 1.0}}}'
+```
