@@ -90,7 +90,7 @@ sudo shutdown now
 ※ポータブルのバッテリーがリチウムポリマーを使用しているため、電源には十分に注意すること
 
 ## SLAMで地図作成
-gmappingでキーボードからの入力で移動して地図を作成する方法
+キーボードからの入力で移動し、その後、gmappingで地図を作成する方法
 ```
 rosbag record -o slamdata /scan /tf
 roslaunch tms_rc_pot portable_minimum.launch
