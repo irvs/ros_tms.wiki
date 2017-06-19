@@ -198,4 +198,5 @@ rosservice call /tms_ts_master "{rostime: 0, task_id: 8001, robot_id: 2003, obje
 default value
 
 refrigerator:(7.2,5.65,0.73)
+
 kitchen:(9.3,5.6,0.82)
