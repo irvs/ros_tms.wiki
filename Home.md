@@ -11,7 +11,7 @@ Ryo Kurazume, Yoonseok Pyo, Kazuto Nakashima, Tokuo Tsuji, Akihiro Kawamura, Fea
 Yoonseok Pyo, Kouhei Nakashima, Shunya Kuwahata, Ryo Kurazume, Tokuo Tsuji, Ken’ichi Morooka, Tsutomu Hasegawa, Service robot system with an informationally structured environment, Robotics and Autonomous Systems, Volume 74, Part A, December 2015, Pages 148-165, ISSN 0921-8890, http://dx.doi.org/10.1016/j.robot.2015.07.010.
 
 # Version information
-## Version 5.0 for ROS Indigo 
+## Version 5.0 for ROS Kinetic 
 * date : 2017.04.01 (since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)
 * current version : 5.0.1 (2017.04.01)
 * url : https://github.com/irvs/ros_tms/wiki/install(kinetic)
