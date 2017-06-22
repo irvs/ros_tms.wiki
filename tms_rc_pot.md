@@ -100,6 +100,7 @@ rosrun tms_rc_pot portable_keyop
 ```
 rosbag play slamdata
 roslaunch tms_rc_pot portable_slam.launch
+rosrun map_server map_saver
 ```
 ## 1m前進させたい時
 ```
