@@ -13,29 +13,19 @@ IPv4 Settings >> Manual >> Set network below
 * DNS servers 133.5.6.1
 * Search domains ait.kyushu-u.ac.jp
 
-### 1.3 Setup NTP (Network Time Protocol)
+### 1.3 Setup NTP (Network Time Protocol) Optional
 
 : Clock synchronization is important for ROS. :)
 
-1) Install Chrony
-
+1) Change NTP server
 ```sh
-sudo apt-get install chrony
+sudo sed -i 's/#NTP=/NTP=ntp.nict.jp/g' /etc/systemd/timesyncd.conf 
 ```
 
-2) Setup sync NTP
+2) Check NTP
 
 ```sh
-sudo gedit /etc/chrony/chrony.conf
-```
-comment out and add following sentences
-```sh
-#pool 2.debian.pool.ntp.org offline iburst
-server ntp.nict.jp iburst 
-```
-restart 
-```sh
-sudo service chrony restart
+systemctl -l status systemd-timesyncd 
 ```
 
 # 2. Install ROS
