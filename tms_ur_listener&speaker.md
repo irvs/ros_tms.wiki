@@ -17,3 +17,27 @@ B-Senサーバー上で、terminatorを立ち上げ「piterm」コマンドで7�
 122|123<br>
 124|125<br>
 129|xxx<br>
+
+# 音声認識サービスの準備
+### 最低限立ち上げておくべきノード
+* roscore
+* tms_db_manager
+* tms_ur_listener
+* tms_ur_speaker
+
+### ロボットサービス
+各ロボットのコントローラとタスクスケジューラを立ち上げておく  
+[commands](commands)「Prepare to run task」参照
+
+### set_alarmタスク
+tms_ss_pozyxを立ち上げておく
+
+### light on/offタスク
+サーバーについた無線wifiドングルでcodemariに接続しておく
+
+### bed_controlタスク
+tms_rc_bedを立ち上げておく
+
+### 知識Q&A api
+知識Q&A apiのapikeyのライセンスが切れてないことを確認  
+apikeyの場所は/home/rts/apikey
