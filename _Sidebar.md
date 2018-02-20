@@ -43,6 +43,7 @@ Sensor System
 * [tms_ss_vs](tms_ss_vs) 
 * [tms_ss_pot](tms_ss_pot) 
 * [tms_ss_nfbed](tms_ss_nfbed) 
+* [tms_ss_pozyx](tms_ss_pozyx)
 
 State Analyzer
 * [tms_sa_bas](tms_sa_bas)
