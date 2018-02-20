@@ -12,8 +12,8 @@ rosrun tms_ur_speaker tms_ur_speaker_node
 ```
 
 # 楽にSSHする方法
-B-Senサーバー上で、terminatorを立ち上げ「piterm」コマンドで7台一気にSSHできる
-120|121
-122|123
-124|125
-129|xxx
+B-Senサーバー上で、terminatorを立ち上げ「piterm」コマンドで7台一気にSSHできる<br>
+120|121<br>
+122|123<br>
+124|125<br>
+129|xxx<br>
