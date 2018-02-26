@@ -4,6 +4,10 @@ ssh pi@192.168.4.120
 roslaunch tms_ur_listener tms_ur_listener_client.launch
 ```
 ↑これを120~125の6台分行う。
+その後、サーバーで下のコマンドを実行
+```sh
+rosrun tms_ur_listener tms_ur_listener_server.py
+```
 
 # tms_ur_speakerの立ち上げ(192.168.4.129)
 ```sh
@@ -33,7 +37,7 @@ B-Senサーバー上で、terminatorを立ち上げ「piterm」コマンドで7�
 tms_ss_pozyxを立ち上げておく
 
 ### light on/offタスク
-サーバーについた無線wifiドングルでcodemariに接続しておく
+サーバーについた無線wifiドングルでAirPortNに接続しておく
 
 ### bed_controlタスク
 tms_rc_bedを立ち上げておく
