@@ -3,7 +3,7 @@
 ## Execute command
 
 ```
-ssh box02@192.168.4.201 (9daiBox)
+ssh box03@192.168.4.211 (9daiBox)
 ./start_omniNames 
 rosrun tms_rc_smartpal_control smartpal5_control
 or
