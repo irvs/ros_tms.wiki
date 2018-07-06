@@ -6,33 +6,31 @@
 
 generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine "smach".(SMACH:[smach](http://wiki.ros.org/smach))
 
-:speech_balloon:tms_ts_master : URを受け取ってリストに格納,サブタスクの終了やエラー通知を制御(state_control)
+:speech_balloon:tms_ts_master : Receive user requests and store them to list, manage the execution of subtasks and notification of errors (state_control)
 
-:speech_balloon:tms_ts_nodelet : サブタスク分解,URからの引数をもらってSMACHスクリプト生成,実行
-
+:speech_balloon:tms_ts_nodelet : Decomposition task to subtasks, execution of SMACH scripts using parameters defined in user requests. 
 
 # 1. How to run
 
-* 先に起動しておくもの
+* Preparation
 ```
 roscore
 roslaunch tms_db_manager tms_db_manager.launch
 rosrun tms_ss_vicon vicon_stream(+ vicon tracker)
 cd ~/choreonoid && bin/choreonoid(+ push necessary buttons)
 robots' driver
-// move,grasp,giveでは,
-// SmartPalVのRCでは,各命令のreturnのタイミングを
-// ロボットの状態がReadyになるまで待機していることが前提
-// smartpal5_2はローカルで変更された関数があるので注意．
+// In move,grasp, and give tasks,
+// it is assumed that TMS_RC for SmartPal V waits for the return command of each operation 
+// Note that smartpal5_2 has locally revised functions.
 ```
 <!--
-:star: (move,graspで引数にoidを使うとき)物品を手動で配置
+:star: (When oid parameter is set in move and grasp tasks) Put an object manually
 
-1. SmartPalV,棚6011のとき:チップスター(x,y,z,place,sensor,state)=(615,30,830,6011,3001 or 3005,1)
+1. SmartPalV, Shelf 6011 : Chipstar (x,y,z,place,sensor,state)=(615,30,830,6011,3001 or 3005,1)
 
-2. SmartPalV,棚6010のとき:チップスター(x,y,z,place,sensor,state)=(230,0,600,6010,3001 or 3005,1)
+2. SmartPalV, Shelf 6010 : Chipstar (x,y,z,place,sensor,state)=(230,0,600,6010,3001 or 3005,1)
 -->
-* TSとSmach Viewerの起動
+* Start TS and Smach Viewer
 ```
 // run ts_master
 rosrun tms_ts_ts ts_master
