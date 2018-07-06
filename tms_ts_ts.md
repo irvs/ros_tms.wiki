@@ -6,7 +6,7 @@
 
 generate python script for task executing. Subtask will be operated in sequential or parallel through task executing machine "smach".(SMACH:[smach](http://wiki.ros.org/smach))
 
-:speech_balloon:tms_ts_master : Receive user requests and store them to list, manage the execution of subtasks and notification of errors (state_control)
+:speech_balloon:tms_ts_master : Receive user requests and store them to the list, manage the execution of subtasks and notification of errors (state_control)
 
 :speech_balloon:tms_ts_nodelet : Decomposition task to subtasks, execution of SMACH scripts using parameters defined in user requests. 
 
