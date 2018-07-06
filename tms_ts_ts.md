@@ -8,7 +8,7 @@ generate python script for task executing. Subtask will be operated in sequentia
 
 :speech_balloon:tms_ts_master : Receive user requests and store them to the list, manage the execution of subtasks and notification of errors (state_control)
 
-:speech_balloon:tms_ts_nodelet : Decompose a task to subtasks, execution of SMACH scripts using parameters defined in user requests. 
+:speech_balloon:tms_ts_nodelet : Decompose a task to subtasks, execute SMACH scripts using parameters defined in user requests. 
 
 # 1. How to run
 
