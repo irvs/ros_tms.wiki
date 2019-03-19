@@ -2,7 +2,6 @@ ROS-TMS
 * [Introduction](home)
 * [Installation](install(kinetic))
 * [Installation(<=4.0)](install(indigo))
-* [tms_nw](network module)
 * [Commands](commands)
 
 
