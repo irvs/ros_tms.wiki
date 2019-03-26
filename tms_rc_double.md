@@ -7,7 +7,7 @@ Double
 ROS-TMS Server
 * tms_db_manager, tms_ur_listener, tms_rp_voronoi, task_scheduler等のノードを起動しておく 
 
-(基本的にはCommandsのPrepare to run taskを参照)
+(基本的には[Commands](commands)のPrepare to run taskを参照)
 
 * 自己位置推定
     * Viconを利用する場合
