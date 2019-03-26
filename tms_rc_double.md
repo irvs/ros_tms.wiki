@@ -25,6 +25,7 @@ ROS-TMS Server
     事前に上位層のROS-TMSのtms_nw/resources/tms.jsonにskype_idを記載しておく
     * ROS-TMS
     AndroidのアプリケーションをReact Native(Javascript)で記述しているのでrosbridgeで接続する(rosjavaで書き直せば要らない)
+
     ``` roslaunch rosbridge_server rosbridge_websocket ```
     * Android
     Applicationを起動しておけばtms_urにおいて「話す」タスクが実行されれば通話が発信される。アプリを起動してしばらくするとサービスが停止するので直前に起動するとよい(要改善)
