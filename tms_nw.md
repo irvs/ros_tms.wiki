@@ -55,7 +55,6 @@
     
     ```roscd tms_nw_svr && node server```
 * 928室
-ROS-TMS server
     ```
     roscore
     roslaunch tms_db_manager tms_db_manager.launch
@@ -89,7 +88,7 @@ Slackのtms_urチャンネルまたはマイクに対して要求を行うこと
 2. 3階層の場合
 ![構成図](https://github.com/irvs/ros_tms/blob/develop/tms_nw/img/three-level.png?raw=true "3階層の構成例")
 928室から太郎さんまたは次郎さんのサービスを利用する例
-* 上位層、928室
+* Floor-TMS、928室
     2階層の場合と同様
 * 957室
     ```
