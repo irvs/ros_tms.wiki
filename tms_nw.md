@@ -53,7 +53,7 @@
     事前に下位層の各ROS-TMSのIPアドレスをtms_nw/resources/tms.jsonにセットしておく
     (tms.jsonはIPアドレスと名前だけでなくskype_idも記載されているためgitignoreに指定してある)
     
-    roscd tms_nw_svr && node server
+    ```roscd tms_nw_svr && node server```
 * 928室
 ROS-TMS server
     ```
