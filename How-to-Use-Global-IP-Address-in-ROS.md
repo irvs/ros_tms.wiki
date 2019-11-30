@@ -1,4 +1,4 @@
-# How To Use Global IP Address in ROS
+# How to Use Global IP Address in ROS
 ### 使用するホスト名とIPアドレスの確認(例)
 | ホスト名 | ローカルIP | グローバルIP |
 | :---: | :---: | :---: |
