@@ -78,4 +78,4 @@ ETC.
 * [How to set the smartpal's pc](smartpal_control_pc)
 * [How to configure rosjava apps with gradle](how-to-configure-rosjava-apps-with-gradle)
 * [How to use oculus for VR interface](How-to-use-oculus-for-VR-interface)
-* [How to Use Global IP Address in ROS](How To Use Global IP Address in ROS)
+* [How to Use Global IP Address in ROS](How-to-Use-Global-IP-Address-in-ROS)
