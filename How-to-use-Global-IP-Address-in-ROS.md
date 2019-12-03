@@ -1,4 +1,4 @@
-# How to Use Global IP Address in ROS
+# How to use Global IP Address in ROS
 ### 使用するホスト名とIPアドレスの確認(例)
 | ホスト名 | ローカルIP | グローバルIP |
 | :---: | :---: | :---: |
@@ -42,14 +42,11 @@
 
 * `~/.bashrc`の編集
 
-&diams; roscoreを立ち上げるマシン(NUC8i5BEK)では、自分のローカルIPを設定します
+すべてのPCにおいて、以下を設定してください
 ```
-export ROS_MASTER_URI=http://192.168.103.2:11311
+export ROS_MASTER_URI=http://NUC8i5BEK:11311
 ```
+roscoreを立ち上げるマシンでは自分のローカルIPを、それ以外ではroscoreを立ち上げるマシンのグローバルIPを設定すれば良いですが、<br>
+編集するファイルをできるだけ最小限にするためホスト名で書いておくことを推奨します。
 
-&diams; それ以外のマシンでは、roscoreを立ち上げるマシンのグローバルIPを設定します
-```
-export ROS_MASTER_URI=http://10.52.18.3:11311
-```
-
-`~/.bashrc`にはROS_MASTER_URIのみ設定し、ROS_HOSTNAMEやROS_IPは設定しないでください
+なお、`~/.bashrc`にはROS_MASTER_URIのみ設定し、ROS_HOSTNAMEやROS_IPは設定しないでください
