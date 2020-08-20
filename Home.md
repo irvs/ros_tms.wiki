@@ -1,5 +1,5 @@
 # ROS-TMS
-* This is a software platform for a service robot system in an informationally structured environment. This system integrates various types of data gathered by distributed sensors, stores them to an on-line database, plans proper service tasks by a service robot, and executes planned robot motion.
+* ROS-TMS is a software platform for a service robot system in an informationally structured environment. This system integrates various types of data gathered by distributed sensors, stores them to an on-line database, plans proper service tasks by a service robot, and executes planned robot motion.
 
 # Reference information
 * Wiki > https://github.com/irvs/ros_tms/wiki
